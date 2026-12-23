@@ -1,14 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:1a1b27,100:70a5fd&text=masaki39&fontColor=ffffff&fontSize=48&fontAlignY=36" />
 
-<table align="right">
-<tr><td width="251" align="center">
-<a href="https://bone-atlas.vercel.app/cases?id=ais-psf"><img width="230" src="assets/bone-atlas.gif" alt="3D animation of scoliosis correction surgery from bone-atlas" /></a>
-<details>
-<summary><sub>Credits</sub></summary>
-<sub><a href="https://github.com/masaki39/bone-atlas">bone-atlas</a> (in development) · 3D models: BodyParts3D, © The Database Center for Life Science, CC BY 4.0 (modified)</sub>
-</details>
-</td></tr>
-</table>
+<a href="https://bone-atlas.vercel.app/cases?id=ais-psf"><picture><source media="(min-width: 1012px)" srcset="https://raw.githubusercontent.com/masaki39/masaki39/main/assets/bone-atlas.gif 1.333x"><img align="right" src="https://raw.githubusercontent.com/masaki39/masaki39/main/assets/blank.gif" alt="3D animation of scoliosis correction surgery from bone-atlas"></picture></a>
 
 <div align="center">
 
@@ -17,11 +9,11 @@
 Orthopedic & Spine surgeon by profession,  
 building small tools as a hobby.
 
-## Tech
+### Tech
 
 <img width="500" src="assets/tech.svg" alt="TypeScript, Python, R, Swift, Lua, React, Next.js, Three.js, Obsidian, Neovim, Bash, Docker, GitHub Actions, Vite, Zotero, Anki" />
 
-## Stats
+### Stats
 
 <img height="120" src="https://github-readme-stats-three-chi-95.vercel.app/api?username=masaki39&theme=tokyonight&show_icons=true&include_all_commits=true" />
 <img height="120" src="https://github-readme-stats-three-chi-95.vercel.app/api/top-langs/?username=masaki39&theme=tokyonight&layout=compact" />
@@ -29,5 +21,16 @@ building small tools as a hobby.
 </div>
 
 <br clear="all" />
+
+<div align="center">
+<a href="https://bone-atlas.vercel.app/cases?id=ais-psf"><picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/masaki39/masaki39/main/assets/bone-atlas.gif 1.333x"><img src="https://raw.githubusercontent.com/masaki39/masaki39/main/assets/blank.gif" alt="3D animation of scoliosis correction surgery from bone-atlas"></picture></a>
+</div>
+
+<div align="right">
+<details>
+<summary><sub>Credits</sub></summary>
+<sub><a href="https://github.com/masaki39/bone-atlas">bone-atlas</a> (in development)<br>3D models: BodyParts3D<br>© The Database Center for Life Science<br>CC BY 4.0 (modified)</sub>
+</details>
+</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1a1b27,100:70a5fd&section=footer" />
